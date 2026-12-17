@@ -1,0 +1,50 @@
+
+/* READ ONLY INPUT */
+
+.product-form-group input.outgoing-readonly {
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: default;
+}
+
+/* REMAINING STOCK */
+
+.outgoing-stock-remaining {
+  font-size: 12px;
+  font-weight: 500;
+  color: #059669;
+  line-height: 1.5;
+}
+
+/* INSUFFICIENT STOCK */
+
+.outgoing-stock-error {
+  font-size: 12px;
+  font-weight: 500;
+  color: #dc2626;
+  line-height: 1.5;
+}
+
+/* INFORMATION MESSAGE */
+
+.outgoing-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  color: #c2410c;
+}
+
+.outgoing-info svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.outgoing-info p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}

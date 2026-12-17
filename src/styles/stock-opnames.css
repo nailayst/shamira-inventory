@@ -1,0 +1,380 @@
+
+/* =============================================
+   SHAMIRA DAILY WEAR
+   STOCK OPNAME STYLING
+   ============================================= */
+
+
+/* =============================================
+   1. SUMMARY CARDS
+   ============================================= */
+
+.receivings-summary.opname-summary {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.opname-summary .receiving-stat-card {
+  padding: 20px;
+  gap: 14px;
+}
+
+.opname-summary .receiving-stat-icon.orange {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+
+/* =============================================
+   2. ADJUSTMENT STATUS
+   ============================================= */
+
+.opname-adjustment {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  background: #fff7ed;
+  color: #c2410c;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.opname-no-adjustment {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  background: #f1f5f9;
+  color: #64748b;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+
+/* =============================================
+   3. ADD STOCK OPNAME MODAL
+   ============================================= */
+
+.product-modal.opname-modal {
+  width: 100%;
+  max-width: 800px;
+}
+
+.opname-modal .receiving-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.opname-stock-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.opname-stock-grid .product-form-group {
+  min-width: 0;
+}
+
+.opname-stock-grid input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* READ ONLY INPUT */
+
+.opname-modal input.opname-readonly {
+  background: #f1f5f9;
+  color: #475569;
+  font-weight: 600;
+  cursor: default;
+}
+
+.opname-modal input.opname-readonly:focus {
+  outline: none;
+  border-color: #dbe2ea;
+  box-shadow: none;
+}
+
+
+/* DIFFERENCE COLORS */
+
+.opname-modal input.opname-positive,
+.opname-detail-modal .opname-positive {
+  color: #059669;
+  font-weight: 600;
+}
+
+.opname-modal input.opname-negative,
+.opname-detail-modal .opname-negative {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.opname-detail-modal .opname-neutral {
+  color: #64748b;
+  font-weight: 500;
+}
+
+
+/* ADJUSTMENT REASON */
+
+.opname-modal .opname-reason {
+  width: 100%;
+  min-height: 85px;
+  padding: 11px 12px;
+  box-sizing: border-box;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.opname-modal .opname-reason::placeholder {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.opname-modal .opname-reason:focus {
+  outline: none;
+  border-color: #64748b;
+  box-shadow: 0 0 0 3px #f1f5f9;
+}
+
+.opname-modal .opname-reason:disabled {
+  background: #f8fafc;
+  cursor: not-allowed;
+}
+
+
+/* =============================================
+   4. DETAIL STOCK OPNAME MODAL
+   ============================================= */
+
+.product-modal.opname-detail-modal {
+  width: 100%;
+  max-width: 900px;
+}
+
+
+/* TRANSACTION INFORMATION */
+
+.opname-detail-information {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.opname-information-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.opname-information-item span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.opname-information-item strong {
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+/* DETAIL SECTION */
+
+.opname-detail-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.opname-detail-section h3 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+/* DETAIL TABLE */
+
+.opname-detail-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.opname-detail-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.opname-detail-table th {
+  padding: 13px 14px;
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.opname-detail-table td {
+  padding: 15px 14px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.opname-detail-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.opname-detail-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.opname-detail-table th:nth-child(n+4),
+.opname-detail-table td:nth-child(n+4) {
+  text-align: center;
+}
+
+.opname-detail-table .receivings-empty {
+  padding: 30px 15px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+
+/* PRODUCT INFORMATION */
+
+.opname-product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.opname-product-info strong {
+  color: #1e293b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.opname-product-info span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+
+/* ADJUSTMENT REASON LIST */
+
+.opname-reason-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.opname-reason-card {
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.opname-reason-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.opname-reason-header > strong {
+  font-size: 15px;
+}
+
+.opname-reason-card p {
+  margin: 12px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+
+/* NO ADJUSTMENT MESSAGE */
+
+.opname-no-adjustment-message {
+  padding: 16px;
+  background: #ecfdf5;
+  border: 1px solid #d1fae5;
+  border-radius: 8px;
+  color: #047857;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+/* =============================================
+   5. RESPONSIVE
+   ============================================= */
+
+@media (max-width: 1100px) {
+
+  .receivings-summary.opname-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .receivings-summary.opname-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .product-modal.opname-modal,
+  .product-modal.opname-detail-modal {
+    max-width: 100%;
+  }
+
+  .opname-detail-information {
+    gap: 16px;
+    padding: 16px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .opname-stock-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .opname-detail-information {
+    grid-template-columns: 1fr;
+  }
+
+  .opname-summary .receiving-stat-card {
+    padding: 16px;
+  }
+
+}

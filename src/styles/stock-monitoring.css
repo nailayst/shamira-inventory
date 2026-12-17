@@ -1,0 +1,535 @@
+
+/* =============================================
+   SUMMARY CARDS
+============================================= */
+
+.monitoring-summary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.monitoring-summary .receiving-stat-card {
+  padding: 20px;
+  gap: 14px;
+  min-width: 0;
+}
+
+.monitoring-summary .receiving-stat-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+}
+
+.monitoring-summary .receiving-stat-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.monitoring-summary .receiving-stat-icon.green {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.monitoring-summary .receiving-stat-icon.orange {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.monitoring-summary .receiving-stat-icon.red {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+
+/* =============================================
+   TOOLBAR
+============================================= */
+
+.monitoring-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.monitoring-toolbar .receivings-search {
+  flex: 1;
+  min-width: 220px;
+}
+
+.monitoring-toolbar .receivings-filter {
+  min-width: 160px;
+}
+
+.monitoring-toolbar .product-refresh {
+  white-space: nowrap;
+}
+
+
+/* =============================================
+   TABLE
+============================================= */
+
+.monitoring-table {
+  width: 100%;
+  min-width: 850px;
+}
+
+.monitoring-table th,
+.monitoring-table td {
+  vertical-align: middle;
+}
+
+.monitoring-table th:first-child {
+  width: 60px;
+}
+
+.monitoring-table th:nth-child(2) {
+  min-width: 100px;
+}
+
+.monitoring-table th:nth-child(3) {
+  min-width: 160px;
+}
+
+.monitoring-table th:nth-child(4) {
+  min-width: 110px;
+}
+
+.monitoring-table th:nth-child(5),
+.monitoring-table th:nth-child(6) {
+  min-width: 120px;
+}
+
+.monitoring-table th:nth-child(7) {
+  min-width: 100px;
+}
+
+
+/* =============================================
+   PRODUCT INFORMATION
+============================================= */
+
+.monitoring-sku {
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.monitoring-product-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+
+/* =============================================
+   STOCK INFORMATION
+============================================= */
+
+.monitoring-stock-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.monitoring-stock-info strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.monitoring-stock-info span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.monitoring-stock-info strong.monitoring-safe {
+  color: #059669;
+}
+
+.monitoring-stock-info strong.monitoring-low {
+  color: #ea580c;
+}
+
+.monitoring-stock-info strong.monitoring-empty {
+  color: #dc2626;
+}
+
+
+/* =============================================
+   STOCK STATUS BADGES
+============================================= */
+
+.monitoring-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.monitoring-status.monitoring-safe {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.monitoring-status.monitoring-low {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.monitoring-status.monitoring-empty {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+
+/* =============================================
+   RESPONSIVE
+============================================= */
+
+@media (max-width: 1200px) {
+  .monitoring-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1000px) {
+  .monitoring-toolbar .receivings-search {
+    flex-basis: 100%;
+  }
+
+  .monitoring-toolbar .receivings-filter {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .monitoring-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .monitoring-toolbar .receivings-search {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .monitoring-toolbar .receivings-filter {
+    min-width: 0;
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .monitoring-toolbar .product-refresh {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+
+/* =============================================
+   RESTOCK APPROVAL ACTIONS
+============================================= */
+
+.restock-approval-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.restock-process-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #172339;
+  border-radius: 8px;
+  background: #172339;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.restock-process-button:hover {
+  background: #334155;
+  border-color: #334155;
+}
+
+
+/* =============================================
+   DECISION MODAL
+============================================= */
+
+.product-modal.restock-decision-modal {
+  width: 100%;
+  max-width: 920px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.restock-decision-modal > form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.restock-decision-modal .product-modal-header,
+.restock-decision-modal .product-modal-footer {
+  flex-shrink: 0;
+}
+
+.restock-decision-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+
+/* =============================================
+   DECISION FORM
+============================================= */
+
+.restock-decision-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.restock-decision-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.restock-decision-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.restock-decision-option > svg {
+  flex-shrink: 0;
+}
+
+.restock-option-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 6px;
+}
+
+.restock-option-content strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.restock-option-content span {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #64748b;
+}
+
+
+/* =============================================
+   APPROVE OPTION
+============================================= */
+
+.restock-decision-option.approved {
+  color: #059669;
+}
+
+.restock-decision-option.approved:hover:not(:disabled) {
+  border-color: #10b981;
+  background: #f0fdf4;
+}
+
+.restock-decision-option.approved.selected {
+  border-color: #059669;
+  background: #ecfdf5;
+  box-shadow: 0 0 0 1px #059669;
+}
+
+
+/* =============================================
+   REJECT OPTION
+============================================= */
+
+.restock-decision-option.rejected {
+  color: #dc2626;
+}
+
+.restock-decision-option.rejected:hover:not(:disabled) {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.restock-decision-option.rejected.selected {
+  border-color: #dc2626;
+  background: #fef2f2;
+  box-shadow: 0 0 0 1px #dc2626;
+}
+
+.restock-decision-option:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* =============================================
+   DECISION NOTES
+============================================= */
+
+.restock-decision-textarea {
+  display: block;
+  width: 100%;
+  min-height: 110px;
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.restock-decision-textarea:focus {
+  border-color: #64748b;
+}
+
+.restock-decision-textarea::placeholder {
+  color: #94a3b8;
+}
+
+.restock-decision-textarea:disabled {
+  background: #f8fafc;
+  cursor: not-allowed;
+}
+
+.restock-note-hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #dc2626;
+}
+
+
+/* =============================================
+   SUBMIT DECISION BUTTON
+============================================= */
+
+.restock-submit-decision {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 18px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #172339;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.restock-submit-decision.approved {
+  background: #059669;
+  border-color: #059669;
+}
+
+.restock-submit-decision.approved:hover:not(:disabled) {
+  background: #047857;
+  border-color: #047857;
+}
+
+.restock-submit-decision.rejected {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+.restock-submit-decision.rejected:hover:not(:disabled) {
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+
+.restock-submit-decision:disabled {
+  background: #cbd5e1;
+  border-color: #cbd5e1;
+  color: #ffffff;
+  cursor: not-allowed;
+}
+
+
+/* =============================================
+   RESPONSIVE DESIGN
+============================================= */
+
+@media (max-width: 768px) {
+  .product-modal.restock-decision-modal {
+    max-width: calc(100vw - 24px);
+    max-height: 90vh;
+  }
+
+  .restock-decision-options {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .restock-decision-option {
+    padding: 16px;
+  }
+
+  .restock-approval-actions {
+    gap: 6px;
+  }
+
+  .restock-decision-modal-body {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .restock-decision-modal .product-modal-footer {
+    flex-wrap: wrap;
+  }
+
+  .restock-decision-modal .product-modal-footer button {
+    flex: 1;
+  }
+}

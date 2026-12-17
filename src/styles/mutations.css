@@ -1,0 +1,222 @@
+
+/* =============================================
+   SUMMARY CARDS
+============================================= */
+
+.mutations-summary {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mutations-summary .receiving-stat-icon.green {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.mutations-summary .receiving-stat-icon.red {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.mutations-summary .receiving-stat-icon.orange {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+
+/* =============================================
+   TOOLBAR
+============================================= */
+
+.mutations-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.mutations-toolbar .receivings-search {
+  flex: 1;
+  min-width: 220px;
+}
+
+.mutations-toolbar .receivings-filter {
+  min-width: 150px;
+}
+
+.mutations-toolbar .product-refresh {
+  white-space: nowrap;
+}
+
+
+/* =============================================
+   TABLE
+============================================= */
+
+.mutations-table {
+  width: 100%;
+  min-width: 850px;
+}
+
+.mutations-table th,
+.mutations-table td {
+  vertical-align: middle;
+}
+
+.mutations-table th:first-child {
+  width: 60px;
+}
+
+.mutations-table th:nth-child(2) {
+  min-width: 135px;
+}
+
+.mutations-table th:nth-child(3) {
+  min-width: 170px;
+}
+
+.mutations-table th:nth-child(4) {
+  min-width: 145px;
+}
+
+.mutations-table th:nth-child(5) {
+  min-width: 100px;
+}
+
+.mutations-table th:nth-child(6) {
+  min-width: 150px;
+}
+
+
+/* =============================================
+   DATE, PRODUCT, AND QUANTITY
+============================================= */
+
+.mutation-date-info,
+.mutation-product-info,
+.mutation-quantity-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.mutation-date-info strong,
+.mutation-product-info strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.mutation-date-info span,
+.mutation-product-info span,
+.mutation-quantity-info span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+
+/* =============================================
+   MUTATION TYPE BADGES
+============================================= */
+
+.mutation-type {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mutation-type.mutation-in {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.mutation-type.mutation-out {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.mutation-type.mutation-adjustment {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.mutation-type.mutation-neutral {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+
+/* =============================================
+   MUTATION QUANTITY
+============================================= */
+
+.mutation-quantity-info strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mutation-positive {
+  color: #059669;
+}
+
+.mutation-negative {
+  color: #dc2626;
+}
+
+.mutation-neutral {
+  color: #64748b;
+}
+
+
+/* =============================================
+   REFERENCE
+============================================= */
+
+.mutation-reference {
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+  overflow-wrap: anywhere;
+}
+
+
+/* =============================================
+   RESPONSIVE
+============================================= */
+
+@media (max-width: 1100px) {
+  .mutations-toolbar .receivings-search {
+    flex-basis: 100%;
+  }
+
+  .mutations-toolbar .receivings-filter {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .mutations-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .mutations-toolbar .receivings-search {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .mutations-toolbar .receivings-filter {
+    min-width: 0;
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .mutations-toolbar .product-refresh {
+    flex: 1;
+    justify-content: center;
+  }
+}
